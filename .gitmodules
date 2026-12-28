@@ -11,3 +11,6 @@
 	path = maddm_models
 	url = https://github.com/maddmhep/maddm_models.git
 	branch = main
+[submodule "NLO_TypeIII"]
+	path = NLO_TypeIII
+	url = https://github.com/BFuks/NLO_TypeIII.git
